@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hippogriffe"
+version = "0.1.0"
+description = "A tool to generate simplified documentation from Python packages using Griffe"
+readme = "README.md"
+authors = [
+    {name = "Talbot Knighton", email = "talbotknighton@gmail.com"}
+]
+license = {text = "MIT"}
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+keywords = ["documentation", "griffe", "api", "llm"]
+dependencies = [
+    "griffe>=1.4.0",
+]
+requires-python = ">=3.8"
+
+[project.urls]
+"Homepage" = "https://github.com/yourusername/hippogriffe"
+"Bug Tracker" = "https://github.com/yourusername/hippogriffe/issues"
+
+[project.scripts]
+hippogriffe = "hippogriffe.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["hippogriffe*"]
+
+[tool.black]
+line-length = 88
+target-version = ["py38"]
+
+[tool.isort]
+profile = "black"
+line_length = 88
+
+[dependency-groups]
+dev = [
+    "numpy>=1.24.4",
+]

@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/hippogriffe/__init__.py
+src/hippogriffe/cli.py
+src/hippogriffe/core.py
+src/hippogriffe.egg-info/PKG-INFO
+src/hippogriffe.egg-info/SOURCES.txt
+src/hippogriffe.egg-info/dependency_links.txt
+src/hippogriffe.egg-info/entry_points.txt
+src/hippogriffe.egg-info/requires.txt
+src/hippogriffe.egg-info/top_level.txt
+tests/test_hippogriffe.py
