@@ -25,8 +25,9 @@ classifiers = [
 keywords = ["documentation", "griffe", "api", "llm"]
 dependencies = [
     "griffe>=1.4.0",
+    "trendify>=1.2.11",
 ]
-requires-python = ">=3.8"
+requires-python = ">=3.11"
 
 [project.urls]
 "Homepage" = "https://github.com/yourusername/hippogriffe"
@@ -49,5 +50,5 @@ line_length = 88
 
 [dependency-groups]
 dev = [
-    "numpy>=1.24.4",
+    "pydantic>=2.10.6",
 ]
